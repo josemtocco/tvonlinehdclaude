@@ -1,27 +1,27 @@
 {
- "gerado_em": "2026-11-29T15:05:15Z",
- "atualizacao": 13,
+ "gerado_em": "2026-11-29T23:44:29Z",
+ "atualizacao": 14,
  "limite_falhas": 6,
  "catalogo_site": 580,
- "com_link": 468,
- "na_lista": 274,
- "tocando": 260,
+ "com_link": 534,
+ "na_lista": 324,
+ "tocando": 310,
  "em_falha": 14,
- "removidos": 194,
+ "removidos": 210,
  "novos": 0,
  "fora_do_site": 0,
  "por_categoria": {
-  "Esportes": 9,
-  "Infantil": 14,
-  "Documentários": 4,
-  "Filmes e Séries": 26,
-  "Notícias": 17,
-  "Abertos": 39,
-  "Variedades": 165
+  "Esportes": 19,
+  "Infantil": 17,
+  "Documentários": 5,
+  "Filmes e Séries": 38,
+  "Notícias": 18,
+  "Abertos": 51,
+  "Variedades": 176
  },
  "detalhes_falha": [
   {
-   "nome": "channel 1",
+   "nome": "real madrid tv",
    "motivo": "HTTP 404"
   },
   {
@@ -41,6 +41,10 @@
    "motivo": "HTTP 404"
   },
   {
+   "nome": "cinebrasil tv",
+   "motivo": "HTTP 404"
+  },
+  {
    "nome": "anime channel tv",
    "motivo": "HTTP 404"
   },
@@ -50,14 +54,6 @@
   },
   {
    "nome": "alma gospel",
-   "motivo": "HTTP 404"
-  },
-  {
-   "nome": "rede vivax tv",
-   "motivo": "HTTP 503"
-  },
-  {
-   "nome": "tv notícias agrícolas",
    "motivo": "HTTP 404"
   },
   {
@@ -75,6 +71,10 @@
   {
    "nome": "o sertão é notícia",
    "motivo": "HTTP 404"
+  },
+  {
+   "nome": "hip-hop vai alem  tv",
+   "motivo": "HTTP 403"
   }
  ]
 }
