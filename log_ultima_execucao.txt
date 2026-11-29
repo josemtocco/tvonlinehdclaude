@@ -1,8 +1,8 @@
 ======================================================================
- TV Online HD -> M3U  |  17/11/2026 01:36:18
+ TV Online HD -> M3U  |  29/11/2026 15:03:50
 ======================================================================
 [0/5] Rede: conexão direta (sem proxy)
-      IP de saída real: 172.x.x.231  país: US
+      IP de saída real: 134.x.x.81  país: US
       BR_IP_CLIENTE ativo: cabeçalhos X-Forwarded-For/X-Real-IP enviados (não muda o IP real da conexão)
       [aviso] a conexão NÃO sai do Brasil: canais com bloqueio regional vão aparecer como falha.
 [1/5] Baixando a pagina inicial...
@@ -16,58 +16,64 @@
       400/580 consultados...
       500/580 consultados...
       580/580 consultados...
-      canais com link resolvido: 163 de 580
+      canais com link resolvido: 468 de 580
       canais no catalogo: 580
-      canais com link direto .m3u8: 163
+      canais com link direto .m3u8: 468
 
-[4/5] Validando transmissões (atualizacao #12)...
+[4/5] Validando transmissões (atualizacao #13)...
       ffprobe disponível: sim
-      50/163 testados (0s)
-      100/163 testados (5s)
-      150/163 testados (9s)
-      163/163 testados (21s)
+      50/468 testados (0s)
+      100/468 testados (0s)
+      150/468 testados (0s)
+      200/468 testados (5s)
+      250/468 testados (9s)
+      300/468 testados (13s)
+      350/468 testados (17s)
+      400/468 testados (22s)
+      450/468 testados (25s)
+      468/468 testados (34s)
 
 [5/5] Lista gerada
 ----------------------------------------------------------------------
 Canais no site .............: 580
-Com link direto ...........: 163
-TOCANDO (na lista) ........: 92
-Em falha (mantidos) .......: 1  (removidos após 6 falhas)
-Removidos nesta rodada ....: 70
+Com link direto ...........: 468
+TOCANDO (na lista) ........: 260
+Em falha (mantidos) .......: 14  (removidos após 6 falhas)
+Removidos nesta rodada ....: 194
 Novos canais ..............: 0
 Fora do site (limpo) ......: 0
-Total na lista ............: 93 canais
+Total na lista ............: 274 canais
 ----------------------------------------------------------------------
 Canais por categoria:
-   Esportes                4
-   Infantil                5
-   Documentários           2
-   Filmes e Séries        10
-   Notícias                5
-   Abertos                 6
-   Variedades             61
+   Esportes                9
+   Infantil               14
+   Documentários           4
+   Filmes e Séries        26
+   Notícias               17
+   Abertos                39
+   Variedades            165
 ----------------------------------------------------------------------
 Removidos após 6 falhas:
+   - 24h dragon ball z
    - 24h friends
    - 24h naruto clássico
-   - 24h todo mundo odeia o cris
+   - a fazenda 18 - 2
+   - a fazenda 18 - 3
+   - a fazenda 18 - 5
+   - ae
+   - amazon prime
    - amazon prime 02
    - amc
+   - amc séries
    - animal planet
    - tv aparecida
+   - apple tv 01
+   - apple tv 02
+   - apple tv 03
+   - apple tv 04
    - apple tv 05
    - apple tv 06
-   - cartoonito
-   - cazétv 4
-   - combate
-   - tv cultura
-   - dazn
-   - discovery channel
-   - discovery science
-   - disney plus 3
-   - espn 5
-   - globo df
-   - globo go
+   - band rj
 ----------------------------------------------------------------------
-Arquivo: tvonlinehd.m3u  (93 canais)
-Tempo total: 52s
+Arquivo: tvonlinehd.m3u  (274 canais)
+Tempo total: 84s
