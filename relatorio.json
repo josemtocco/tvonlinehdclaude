@@ -1,39 +1,27 @@
 {
- "gerado_em": "2026-11-29T23:44:29Z",
- "atualizacao": 14,
+ "gerado_em": "2026-11-30T06:14:41Z",
+ "atualizacao": 15,
  "limite_falhas": 6,
  "catalogo_site": 580,
- "com_link": 534,
- "na_lista": 324,
- "tocando": 310,
- "em_falha": 14,
- "removidos": 210,
+ "com_link": 431,
+ "na_lista": 294,
+ "tocando": 283,
+ "em_falha": 11,
+ "removidos": 137,
  "novos": 0,
  "fora_do_site": 0,
  "por_categoria": {
-  "Esportes": 19,
-  "Infantil": 17,
-  "Documentários": 5,
+  "Esportes": 16,
+  "Infantil": 16,
+  "Documentários": 2,
   "Filmes e Séries": 38,
   "Notícias": 18,
-  "Abertos": 51,
-  "Variedades": 176
+  "Abertos": 36,
+  "Variedades": 168
  },
  "detalhes_falha": [
   {
-   "nome": "real madrid tv",
-   "motivo": "HTTP 404"
-  },
-  {
-   "nome": "tv ponto de encontro",
-   "motivo": "HTTP 404"
-  },
-  {
-   "nome": "alma gospel tv",
-   "motivo": "HTTP 404"
-  },
-  {
-   "nome": "tv gideões",
+   "nome": "channel 1",
    "motivo": "HTTP 404"
   },
   {
@@ -41,19 +29,15 @@
    "motivo": "HTTP 404"
   },
   {
-   "nome": "cinebrasil tv",
-   "motivo": "HTTP 404"
-  },
-  {
    "nome": "anime channel tv",
    "motivo": "HTTP 404"
   },
   {
-   "nome": "ia channel",
+   "nome": "alma gospel",
    "motivo": "HTTP 404"
   },
   {
-   "nome": "alma gospel",
+   "nome": "ortv web filmes e variedades culturais",
    "motivo": "HTTP 404"
   },
   {
@@ -75,6 +59,10 @@
   {
    "nome": "hip-hop vai alem  tv",
    "motivo": "HTTP 403"
+  },
+  {
+   "nome": "web canal blecaute tv",
+   "motivo": "HTTP 404"
   }
  ]
 }
