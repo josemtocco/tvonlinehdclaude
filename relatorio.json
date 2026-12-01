@@ -1,31 +1,55 @@
 {
- "gerado_em": "2026-11-30T06:14:41Z",
- "atualizacao": 15,
+ "gerado_em": "2026-12-01T01:07:07Z",
+ "atualizacao": 16,
  "limite_falhas": 6,
  "catalogo_site": 580,
- "com_link": 431,
- "na_lista": 294,
- "tocando": 283,
- "em_falha": 11,
- "removidos": 137,
+ "com_link": 580,
+ "na_lista": 335,
+ "tocando": 319,
+ "em_falha": 16,
+ "removidos": 245,
  "novos": 0,
  "fora_do_site": 0,
  "por_categoria": {
-  "Esportes": 16,
-  "Infantil": 16,
-  "Documentários": 2,
-  "Filmes e Séries": 38,
+  "Esportes": 20,
+  "Infantil": 18,
+  "Documentários": 6,
+  "Filmes e Séries": 41,
   "Notícias": 18,
-  "Abertos": 36,
-  "Variedades": 168
+  "Abertos": 54,
+  "Variedades": 178
  },
  "detalhes_falha": [
+  {
+   "nome": "rede brasil",
+   "motivo": "HTTP 500"
+  },
+  {
+   "nome": "sbt interior sp",
+   "motivo": "HTTP 403"
+  },
+  {
+   "nome": "araruna",
+   "motivo": "HTTP 404"
+  },
   {
    "nome": "channel 1",
    "motivo": "HTTP 404"
   },
   {
+   "nome": "sertão tv",
+   "motivo": "https://stmv8.samcast.com.br/tvsertaonet/tvsertaonet/playlist.m3u8: Co"
+  },
+  {
+   "nome": "alma gospel tv",
+   "motivo": "HTTP 404"
+  },
+  {
    "nome": "tv clássicos ao vivo",
+   "motivo": "HTTP 404"
+  },
+  {
+   "nome": "cinebrasil tv",
    "motivo": "HTTP 404"
   },
   {
@@ -34,10 +58,6 @@
   },
   {
    "nome": "alma gospel",
-   "motivo": "HTTP 404"
-  },
-  {
-   "nome": "ortv web filmes e variedades culturais",
    "motivo": "HTTP 404"
   },
   {
@@ -61,7 +81,7 @@
    "motivo": "HTTP 403"
   },
   {
-   "nome": "web canal blecaute tv",
+   "nome": "araruna tv",
    "motivo": "HTTP 404"
   }
  ]
