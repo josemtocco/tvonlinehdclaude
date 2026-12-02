@@ -1,49 +1,45 @@
 ======================================================================
- TV Online HD -> M3U  |  01/12/2026 01:04:54
+ TV Online HD -> M3U  |  02/12/2026 01:14:19
 ======================================================================
 [0/5] Rede: conexão direta (sem proxy)
-      IP de saída real: 3.x.x.162  país: US
+      IP de saída real: 135.x.x.47  país: US
       BR_IP_CLIENTE ativo: cabeçalhos X-Forwarded-For/X-Real-IP enviados (não muda o IP real da conexão)
       [aviso] a conexão NÃO sai do Brasil: canais com bloqueio regional vão aparecer como falha.
 [1/5] Baixando a pagina inicial...
 [2/5] Lendo as categorias do site...
       categorias encontradas: Esportes, Infantil, Documentários, Filmes e Séries, Notícias, Abertos, Variedades
-      cards de canal na home: 580
+      cards de canal na home: 422
 [3/5] Pedindo os links de transmissao de cada canal...
-      100/580 consultados...
-      200/580 consultados...
-      300/580 consultados...
-      400/580 consultados...
-      500/580 consultados...
-      580/580 consultados...
-      canais com link resolvido: 580 de 580
-      canais no catalogo: 580
-      canais com link direto .m3u8: 580
+      100/422 consultados...
+      200/422 consultados...
+      300/422 consultados...
+      400/422 consultados...
+      422/422 consultados...
+      canais com link resolvido: 422 de 422
+      canais no catalogo: 422
+      canais com link direto .m3u8: 422
 
-[4/5] Validando transmissões (atualizacao #16)...
+[4/5] Validando transmissões (atualizacao #17)...
       ffprobe disponível: sim
-      50/580 testados (0s)
-      100/580 testados (1s)
-      150/580 testados (1s)
-      200/580 testados (1s)
-      250/580 testados (10s)
-      300/580 testados (16s)
-      350/580 testados (21s)
-      400/580 testados (28s)
-      450/580 testados (37s)
-      500/580 testados (45s)
-      550/580 testados (50s)
-      580/580 testados (59s)
+      50/422 testados (2s)
+      100/422 testados (8s)
+      150/422 testados (14s)
+      200/422 testados (17s)
+      250/422 testados (22s)
+      300/422 testados (29s)
+      350/422 testados (35s)
+      400/422 testados (39s)
+      422/422 testados (46s)
 
 [5/5] Lista gerada
 ----------------------------------------------------------------------
-Canais no site .............: 580
-Com link direto ...........: 580
-TOCANDO (na lista) ........: 319
-Em falha (mantidos) .......: 16  (removidos após 6 falhas)
-Removidos nesta rodada ....: 245
+Canais no site .............: 422
+Com link direto ...........: 422
+TOCANDO (na lista) ........: 322
+Em falha (mantidos) .......: 13  (removidos após 6 falhas)
+Removidos nesta rodada ....: 87
 Novos canais ..............: 0
-Fora do site (limpo) ......: 0
+Fora do site (limpo) ......: 158
 Total na lista ............: 335 canais
 ----------------------------------------------------------------------
 Canais por categoria:
@@ -56,26 +52,26 @@ Canais por categoria:
    Variedades            178
 ----------------------------------------------------------------------
 Removidos após 6 falhas:
-   - 24h chaves
-   - 24h dragon ball z
-   - 24h friends
-   - 24h naruto clássico
-   - 24h os simpsons
-   - 24h pica pau
-   - 24h todo mundo odeia o cris
-   - a fazenda 18 - 1
-   - a fazenda 18 - 2
-   - a fazenda 18 - 3
-   - a fazenda 18 - 4
-   - a fazenda 18 - 5
-   - ae
    - amazon prime
    - amazon prime 02
-   - amc
    - amc séries
-   - animal planet
-   - aparecida
    - tv aparecida
+   - apple tv 01
+   - apple tv 02
+   - apple tv 03
+   - apple tv 04
+   - apple tv 05
+   - apple tv 06
+   - canal goat
+   - canal off
+   - cazétv
+   - cazétv 2
+   - cazétv 3
+   - cazétv 4
+   - tv cultura
+   - dazn
+   - disney+
+   - disney+ 02
 ----------------------------------------------------------------------
 Arquivo: tvonlinehd.m3u  (335 canais)
-Tempo total: 134s
+Tempo total: 74s
